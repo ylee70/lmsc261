@@ -1,7 +1,7 @@
 import customtkinter as tk
 import json
 
-bible_file = open('bible_json')
+bible_file = open('bible.json')
 bible_data = json.load(bible_file)
 
 print(bible_data)
@@ -9,18 +9,52 @@ print(bible_data)
 root = tk.CTk()
 root.geometry('600x400')
 
+grateful_list = []
+for book in bible_data:
+        if book["emotion"] == "Grateful":
+            grateful_list.append(book)
 def grateful():
-    print()
+    print(grateful_list)
+
+
+sad_list = []
+for book in bible_data:
+        if book["emotion"] == "Sad":
+            sad_list.append(book)
 def sad():
-    print()
+      print(sad_list)
+
+
+angry_list = []
+for book in bible_data:
+        if book["emotion"] == "Angry":
+            angry_list.append(book)
 def angry():
-    print()
+    print(angry_list)
+
+
+anxious_list = []
+for book in bible_data:
+        if book["emotion"] == "Anxious":
+            anxious_list.append(book)
 def anxious():
-    print()
+    print(anxious_list)
+           
+   
+afraid_list = []
+for book in bible_data:
+        if book["emotion"] == "Afraid":
+            afraid_list.append(book)
 def afraid():
-    print()      
+     print(afraid_list)
+     
+
+hopeful_list = []
+for book in bible_data:
+        if book["emotion"] == "Hopeful":
+            hopeful_list.append(book)
 def hopeful():
-    print()
+    print(hopeful_list)
 
 title = tk.CTkLabel(root, text='Daily Grace')
 question = tk.CTkLabel(root, text='How are you feeling today?')
